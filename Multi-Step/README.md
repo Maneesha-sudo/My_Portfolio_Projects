@@ -81,7 +81,7 @@ npm install
 
 ### Run the app:
 
-npm start
+npm start > https://courageous-malabi.netlify.app/
 
 
 ## 🎨 Folder Structure (Simplified)
